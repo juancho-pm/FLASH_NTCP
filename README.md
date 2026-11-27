@@ -12,7 +12,6 @@ NTCP_conv_flash_same_dose_R_modulation.m
 INFO: implementation of the methodology to compute FLASH NTCPs as presented in the manuscript. More info in the body of the function
 
 
-
 DATA – MATLAB WORKSPACES
 
 NTCP_FLASH.mat
