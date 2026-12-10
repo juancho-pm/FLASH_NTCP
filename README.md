@@ -53,7 +53,7 @@ NTCP_B(R)_ROD*: Nx3 matrices containing the results of the NTCP calculations usi
 	D50_20 refers to the reference D_50=20Gy value for the calculation of the NTCP with the 	LKB model for n=1.
 	_a refers to calculations employing a dose rate modulation sampled from N(0.8, 0.1) simulating a 	multiple field delivery (more info in the manuscript). Otherwise, single field delivery.
 
-NTCP_mod2*: Nx3 matrix containing the results of the NTCP calculations using the phenomenological model, where N is the number of n values (volume parameter), for dose distributions R (_R_) and B (_B_). The first column contains the NTCP values for conventional RT, the second column contains the NTCP values for FLASH, the third column contains the values of D_50 for each value of n. The suffix “_a” refers to calculations employing a dose rate modulation sampled from N(0.8, 0.1) simulating a multiple field delivery (more info in the manuscript). Otherwise, single field delivery.
+NTCP_mod2*: Nx3 matrix containing the results of the NTCP calculations using the phenomenological model, where N is the number of n values (volume parameter), for dose distributions R (_R_) and B (_B_). The first column contains the NTCP values for conventional RT, the second column contains the NTCP values for FLASH, the third column contains the values of D_50 for each value of n. The suffix “_a” and “_a2” refer to calculations employing a dose rate modulation sampled from N(0.8, 0.1) and N(0.8, 0.1) respectively, simulating a multiple field delivery (more info in the manuscript). Otherwise, single field delivery.
 
 NTCP_vs_a_R_hom_6mm: Nx5 matrix, where N is the number of n values (volume parameter), containing the results of the NTCP calculations for dose distribution R and oxygenation of 6 mmHg with different dose rate modulation factors. Each of the 5 columns corresponds to dose rate modulation factors sampled from N(0.8, 0.1), N(0.8, 0.2), N(0.8, 0.3), N(0.8, 0.4), and N(0.8, 0.4) with dose rate modulation factors for high-dose voxels overwritten to unity.
 
@@ -76,7 +76,7 @@ SF_flash*: surviving fractions for FLASH delivery for different dose values, dos
 	het_33 and het_90 refers to the two heterogeneous oxygenations studied in this work.
 	ab10 refers to an alpha/beta of 10 Gy.
 
-random_split_*: dose rate modulation factors for dose distributions B and R sampled from N(0.8, 0.1).
+random_split_*: dose rate modulation factors for dose distributions B and R sampled from N(0.8, 0.1) and N(0.8,0.2) (_2).
 
 u_hom:  vector of simulated oxygenations, homogeneous case.
 
